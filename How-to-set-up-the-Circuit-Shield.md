@@ -1,6 +1,5 @@
 _Click_ ⯈ _to expand_
 
-<details>
 <summary>1. Plug a USB C cable into the Circuit Shield and check that the "PG" LED comes on
 </summary>
 
