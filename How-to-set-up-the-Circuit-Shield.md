@@ -26,7 +26,7 @@ _NOTE: Images for each step coming soon..._
 <summary>8. Insert the Raspberry Pi Compute Module 3 Lite at a 45° angle then carefully click it into place
 </summary>
 
-<summary>9. Plug in the LCD
+<summary>9. Plug in the LCD (WARNING: THE LCD CONNECTOR IS VERY FRAGILE, HANDLE WITH CARE)
 </summary>
 
 <summary>10. Download the Circuit Shield Software then use Win32 Disk Imager to write it to an SD card. Open the `config-cs.txt` file using "Notepad++" then change `#MODE=TESTER` to `MODE=TESTER`
