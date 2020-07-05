@@ -33,7 +33,7 @@ _NOTE: Images for each step coming soon..._
 </summary>
 <br />
 
-[__☆ CIRCUIT SWORD SOFTWARE ☆__](https://github.com/kiteretro/Circuit-Shield/releases)
+[__☆ CIRCUIT SHIELD SOFTWARE ☆__](https://github.com/kiteretro/Circuit-Shield/releases)
 
 <summary>11. Insert the SD card then turn the power switch "ON". Once fully booted check that all of the tests have passed
 </summary>
