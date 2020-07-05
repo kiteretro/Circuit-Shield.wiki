@@ -9,6 +9,7 @@ Remove any black pieces of tape that may be stuck to the front of the LCD before
 
 ## How do I get USB functionality
 A vertical USB male header is required, these can be purchased cheaply online, for example: https://www.aliexpress.com/item/32809504675.html
+
 _Search terms: USB 2.0 Type A Female 4 Pin 2 Foot 180 Short body Flat Side_
 
 ## How do I install Circuit Shield Software updates?
