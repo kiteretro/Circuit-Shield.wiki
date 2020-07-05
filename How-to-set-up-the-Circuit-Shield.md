@@ -1,12 +1,14 @@
 _Click_ ⯈ _to expand_
 
+_NOTE: Images for each step coming soon..._
+
 <summary>1. Plug a USB C cable into the Circuit Shield and check that the "PG" LED comes on
 </summary>
 
 <summary>2. Turn the power switch "ON" and check that the status LEDs come on
 </summary>
 
-<summary>3. Unplug the USB C cable then plug in the battery (WARNING: USING A CONNECTOR WITH THE WRONG PIN-OUT WILL BREAK THE CIRCUIT SWORD)
+<summary>3. Unplug the USB C cable then plug in the battery (WARNING: USING A CONNECTOR WITH THE WRONG PIN-OUT WILL BREAK THE CIRCUIT SHIELD)
 </summary>
 
 <summary>4. Turn the power switch "ON" and check that the status LEDs come on
