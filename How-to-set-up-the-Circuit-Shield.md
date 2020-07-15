@@ -14,10 +14,10 @@ _NOTE: Images for each step coming soon..._
 <summary>4. Turn the power switch "ON" and check that the status LEDs come on
 </summary>
 
-<summary>5. Plug in the USB C cable and check that the "CHRG" and "PG" LEDs come on
+<summary>5. Turn the power switch "OFF". Plug in the USB C cable and check that the "CHRG" and "PG" LEDs come on
 </summary>
 
-<summary>6. Plug in the battery then the USB C cable. Turn the power switch "ON" and check that the status LEDs come on
+<summary>6. Turn the power switch "ON" and check that the status LEDs come on
 </summary>
 
 <summary>7. Cover the Wi-Fi antenna using a layer of Kapton tape
