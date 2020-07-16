@@ -51,7 +51,7 @@ ExecStart=/home/pi/Circuit-Shield/cs-hud/cs-hud -s
 3. Press `CTRL` and `X` then press `ENTER` to save
 4. Run the command `sudo reboot`
 
-## How do I enable joysticks?
+## How do I enable the joystick?
 The joystick is already enabled, no further software configuration is required.
 For the hardware there are two options, one is to use a 'slidepad' style joystick like to PSP1000 and the other is to use a PSVITA FPC joystick.
 The FPC cable orientation is shown below, note that this is an ALPS replacement and is generally the best to use:
