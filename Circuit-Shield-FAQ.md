@@ -7,7 +7,7 @@ Turn the power switch "OFF" then press the "mode" button
 The LCDs originally had a touch panel stuck to them and had to be removed. Part of the cable remains on the screen and can be safely ignored.
 Remove any black pieces of tape that may be stuck to the front of the LCD before assembly.
 
-## How do I get USB functionality
+## How do I get USB functionality?
 A vertical USB male header is required, these can be purchased cheaply online, for example: https://www.aliexpress.com/item/32809504675.html
 
 _Search terms: USB 2.0 Type A Female 4 Pin 2 Foot 180 Short body Flat Side_
