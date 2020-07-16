@@ -35,17 +35,42 @@ _Note that this will hide the icon until the battery reaches 20%, when it will t
 1. Enable SSH and check that the Circuit Shield is connected to Wi-Fi then log in to the Raspberry Pi Compute Module 3 Lite using SSH
 2. Open the file `/lib/systemd/system/cs-hud.service` by running the command `sudo nano /lib/systemd/system/cs-hud.service` then change
 
-```ExecStart=/home/pi/Circuit-Shield/cs-hud/cs-hud```
+```
+ExecStart=/home/pi/Circuit-Shield/cs-hud/cs-hud
+```
 
 to
 
-```ExecStart=/home/pi/Circuit-Shield/cs-hud/cs-hud -s```
+```
+ExecStart=/home/pi/Circuit-Shield/cs-hud/cs-hud -s
+```
 
 3. Press `CTRL` and `X` then press `ENTER` to save
 4. Run the command `sudo reboot`
 
 ## How do I enable joysticks?
-The joystick is already enabled, no further configuration is required
+The joystick is already enabled, no further software configuration is required.
+For the hardware there are two options, one is to use a 'slidepad' style joystick like to PSP1000 and the other is to use a PSVITA FPC joystick.
+The FPC cable orientation is shown below, note that this is an ALPS replacement and is generally the best to use:
+
+<details>
+<summary>Click to expand
+</summary>
+<br />
+[[images/CSh/J.jpg]]
+<br />
+</details>
+
+## Is there a button template?
+<details>
+<summary>Click to expand
+</summary>
+<br />
+Gerbers: [files/CSh/CSH_BTN_TEMPLATE_V3_44x36.zip]
+PDF (printable): [files/CSh/CSH_BTN_TEMPLATE_V3_44x36.pdf]
+[[files/CSh/CSH_BTN_TEMPLATE_V3_44x36.PNG]]
+<br />
+</details>
 
 ## How do I collect the log files?
 1. Plug a USB keyboard into the Circuit Shield
