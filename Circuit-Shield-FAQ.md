@@ -12,6 +12,9 @@ A vertical USB male header is required, these can be purchased cheaply online, f
 
 _Search terms: USB 2.0 Type A Female 4 Pin 2 Foot 180 Short body Flat Side_
 
+## Where can I get a glass lens for the screen?
+[bluishsquirrel.co.uk](https://bluishsquirrel.co.uk/collections/game-boy-pocket-lenses/products/glass-game-boy-pocket-solid-color-screen-lens?variant=31959234215983) has many designs, select "Screen Size - Kite's Circuit Shield" from the configuration options.
+
 ## How do I install Circuit Shield Software updates?
 1. Enable SSH and check that the Circuit Shield is connected to Wi-Fi then log in to the Raspberry Pi Compute Module 3 Lite using SSH
 2. Run the command `cd Circuit-Shield` then run the command `sudo ./update.sh`
