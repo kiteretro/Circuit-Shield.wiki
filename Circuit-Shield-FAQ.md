@@ -65,9 +65,9 @@ The FPC cable orientation is shown below, note that this is an ALPS replacement 
 </details>
 
 ## Is there a button template?
-Gerbers: [Click to download gerbers](../files/CSH_BTN_TEMPLATE_V3_44x36.zip)
+Gerbers: [Click to download gerbers](https://raw.githubusercontent.com/wiki/kiteretro/Circuit-Shield/files/CSH_BTN_TEMPLATE_V3_44x36.zip)
 <br />
-PDF (printable): [Click to download PDF](../files/CSH_BTN_TEMPLATE_V3_44x36.pdf)
+PDF (printable): [Click to download PDF](https://raw.githubusercontent.com/wiki/kiteretro/Circuit-Shield/files/CSH_BTN_TEMPLATE_V3_44x36.pdf)
 <details>
 <summary>Click to expand preview
 </summary>
