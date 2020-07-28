@@ -68,6 +68,8 @@ The FPC cable orientation is shown below, note that this is an ALPS replacement 
 Gerbers: [Click to download gerbers](https://raw.githubusercontent.com/wiki/kiteretro/Circuit-Shield/files/CSH_BTN_TEMPLATE_V3_44x36.zip)
 <br />
 PDF (printable): [Click to download PDF](https://raw.githubusercontent.com/wiki/kiteretro/Circuit-Shield/files/CSH_BTN_TEMPLATE_V3_44x36.pdf)
+<br />
+DXF of outline: [Click to download DXF](https://raw.githubusercontent.com/wiki/kiteretro/Circuit-Shield/files/CSH_V3.1g.dxf)
 <details>
 <summary>Click to expand preview
 </summary>
