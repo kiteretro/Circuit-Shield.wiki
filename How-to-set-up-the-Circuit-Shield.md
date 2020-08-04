@@ -23,6 +23,8 @@ _Click_ ⯈ _to expand_
 </summary>
 <br />
 [[images/CSh/3.jpg]]
+
+Note: Maximum battery size is a 505080 battery (5mm thick, 50mm wide, 80mm tall): [Aliexpress 505080](https://www.aliexpress.com/wholesale?SearchText=505080)
 </details>
 
 <br />
